@@ -1,0 +1,598 @@
+{
+  "scores": {
+    "persistence": {
+      "MAE": 89.875,
+      "RMSE": 150.379,
+      "bias": 13.9583,
+      "p90": 199.3
+    },
+    "seasonal": {
+      "MAE": 423.9583,
+      "RMSE": 592.2485,
+      "bias": 165.3333,
+      "p90": 1137.1
+    },
+    "Ridge": {
+      "MAE": 199.6738,
+      "RMSE": 255.6107,
+      "bias": 45.456,
+      "p90": 389.1008
+    },
+    "ExtraTrees": {
+      "MAE": 240.7017,
+      "RMSE": 320.6512,
+      "bias": 84.3887,
+      "p90": 510.4554
+    },
+    "MLP": {
+      "MAE": 328.321,
+      "RMSE": 458.4513,
+      "bias": 276.362,
+      "p90": 807.7686
+    }
+  },
+  "groups": {
+    "2022": {
+      "persistence": {
+        "MAE": 66.9167,
+        "RMSE": 79.6811,
+        "bias": -32.25,
+        "p90": 112.3
+      },
+      "seasonal": {
+        "MAE": 263.0833,
+        "RMSE": 279.3017,
+        "bias": -263.0833,
+        "p90": 384.4
+      },
+      "Ridge": {
+        "MAE": 106.8472,
+        "RMSE": 121.8789,
+        "bias": -105.4874,
+        "p90": 158.3057
+      },
+      "ExtraTrees": {
+        "MAE": 217.2913,
+        "RMSE": 246.4522,
+        "bias": -217.2913,
+        "p90": 354.8184
+      },
+      "MLP": {
+        "MAE": 100.6915,
+        "RMSE": 135.673,
+        "bias": -46.283,
+        "p90": 200.9544
+      }
+    },
+    "2023": {
+      "persistence": {
+        "MAE": 108.75,
+        "RMSE": 134.3661,
+        "bias": 4.75,
+        "p90": 228.4
+      },
+      "seasonal": {
+        "MAE": 224.75,
+        "RMSE": 265.7986,
+        "bias": -215.25,
+        "p90": 380.4
+      },
+      "Ridge": {
+        "MAE": 129.0242,
+        "RMSE": 153.3626,
+        "bias": 91.3041,
+        "p90": 239.5428
+      },
+      "ExtraTrees": {
+        "MAE": 105.7046,
+        "RMSE": 134.1125,
+        "bias": -81.5647,
+        "p90": 205.5006
+      },
+      "MLP": {
+        "MAE": 133.8003,
+        "RMSE": 162.8502,
+        "bias": 72.9387,
+        "p90": 252.6463
+      }
+    },
+    "2024": {
+      "persistence": {
+        "MAE": 123.1667,
+        "RMSE": 241.6692,
+        "bias": 94.3333,
+        "p90": 231.4
+      },
+      "seasonal": {
+        "MAE": 1101.75,
+        "RMSE": 1111.066,
+        "bias": 1101.75,
+        "p90": 1261.2
+      },
+      "Ridge": {
+        "MAE": 379.4156,
+        "RMSE": 431.1721,
+        "bias": 379.4156,
+        "p90": 571.5942
+      },
+      "ExtraTrees": {
+        "MAE": 549.6327,
+        "RMSE": 566.0799,
+        "bias": 549.6327,
+        "p90": 796.3339
+      },
+      "MLP": {
+        "MAE": 835.1503,
+        "RMSE": 855.3269,
+        "bias": 835.1503,
+        "p90": 1147.993
+      }
+    },
+    "2025": {
+      "persistence": {
+        "MAE": 60.6667,
+        "RMSE": 87.4528,
+        "bias": -11.0,
+        "p90": 172.0
+      },
+      "seasonal": {
+        "MAE": 106.25,
+        "RMSE": 141.0925,
+        "bias": 37.9167,
+        "p90": 246.4
+      },
+      "Ridge": {
+        "MAE": 183.4083,
+        "RMSE": 192.5184,
+        "bias": -183.4083,
+        "p90": 267.4998
+      },
+      "ExtraTrees": {
+        "MAE": 90.1781,
+        "RMSE": 109.9883,
+        "bias": 86.7779,
+        "p90": 129.7167
+      },
+      "MLP": {
+        "MAE": 243.642,
+        "RMSE": 253.375,
+        "bias": 243.642,
+        "p90": 290.1373
+      }
+    }
+  },
+  "predictions": [
+    {
+      "actual": 1774,
+      "persistence": 1808.0,
+      "seasonal": 1594.0,
+      "period": "2022-01",
+      "Ridge": 1782.15878,
+      "ExtraTrees": 1759.75556,
+      "MLP": 1768.54882
+    },
+    {
+      "actual": 1713,
+      "persistence": 1774.0,
+      "seasonal": 1532.0,
+      "period": "2022-02",
+      "Ridge": 1623.05409,
+      "ExtraTrees": 1674.42847,
+      "MLP": 1567.18961
+    },
+    {
+      "actual": 1816,
+      "persistence": 1713.0,
+      "seasonal": 1455.0,
+      "period": "2022-03",
+      "Ridge": 1683.15013,
+      "ExtraTrees": 1627.66417,
+      "MLP": 1501.27159
+    },
+    {
+      "actual": 1929,
+      "persistence": 1816.0,
+      "seasonal": 1814.0,
+      "period": "2022-04",
+      "Ridge": 1803.94221,
+      "ExtraTrees": 1734.63069,
+      "MLP": 1858.56839
+    },
+    {
+      "actual": 1916,
+      "persistence": 1929.0,
+      "seasonal": 1712.0,
+      "period": "2022-05",
+      "Ridge": 1879.2405,
+      "ExtraTrees": 1784.07772,
+      "MLP": 1876.58333
+    },
+    {
+      "actual": 1953,
+      "persistence": 1916.0,
+      "seasonal": 1656.0,
+      "period": "2022-06",
+      "Ridge": 1830.67111,
+      "ExtraTrees": 1799.89861,
+      "MLP": 1930.41272
+    },
+    {
+      "actual": 2103,
+      "persistence": 1953.0,
+      "seasonal": 1670.0,
+      "period": "2022-07",
+      "Ridge": 1885.62174,
+      "ExtraTrees": 1801.32536,
+      "MLP": 2016.28492
+    },
+    {
+      "actual": 2125,
+      "persistence": 2103.0,
+      "seasonal": 1884.0,
+      "period": "2022-08",
+      "Ridge": 2026.67583,
+      "ExtraTrees": 1813.18188,
+      "MLP": 2181.68297
+    },
+    {
+      "actual": 2025,
+      "persistence": 2125.0,
+      "seasonal": 1856.0,
+      "period": "2022-09",
+      "Ridge": 2007.31569,
+      "ExtraTrees": 1818.30347,
+      "MLP": 2226.42647
+    },
+    {
+      "actual": 2131,
+      "persistence": 2025.0,
+      "seasonal": 1847.0,
+      "period": "2022-10",
+      "Ridge": 2004.69173,
+      "ExtraTrees": 1814.39125,
+      "MLP": 2189.49614
+    },
+    {
+      "actual": 2171,
+      "persistence": 2131.0,
+      "seasonal": 1866.0,
+      "period": "2022-11",
+      "Ridge": 2011.53925,
+      "ExtraTrees": 1811.93611,
+      "MLP": 2180.84578
+    },
+    {
+      "actual": 2195,
+      "persistence": 2171.0,
+      "seasonal": 1808.0,
+      "period": "2022-12",
+      "Ridge": 2047.09004,
+      "ExtraTrees": 1803.91097,
+      "MLP": 1998.29377
+    },
+    {
+      "actual": 2155,
+      "persistence": 2195.0,
+      "seasonal": 1774.0,
+      "period": "2023-01",
+      "Ridge": 2199.70045,
+      "ExtraTrees": 2136.02653,
+      "MLP": 2198.48445
+    },
+    {
+      "actual": 1959,
+      "persistence": 2155.0,
+      "seasonal": 1713.0,
+      "period": "2023-02",
+      "Ridge": 2056.17806,
+      "ExtraTrees": 2103.83917,
+      "MLP": 2167.68958
+    },
+    {
+      "actual": 2191,
+      "persistence": 1959.0,
+      "seasonal": 1816.0,
+      "period": "2023-03",
+      "Ridge": 2125.2849,
+      "ExtraTrees": 2105.73736,
+      "MLP": 2199.1681
+    },
+    {
+      "actual": 2298,
+      "persistence": 2191.0,
+      "seasonal": 1929.0,
+      "period": "2023-04",
+      "Ridge": 2219.85153,
+      "ExtraTrees": 2114.595,
+      "MLP": 2323.76096
+    },
+    {
+      "actual": 2396,
+      "persistence": 2298.0,
+      "seasonal": 1916.0,
+      "period": "2023-05",
+      "Ridge": 2313.54325,
+      "ExtraTrees": 2111.65347,
+      "MLP": 2262.30336
+    },
+    {
+      "actual": 2162,
+      "persistence": 2396.0,
+      "seasonal": 1953.0,
+      "period": "2023-06",
+      "Ridge": 2387.02037,
+      "ExtraTrees": 2126.30042,
+      "MLP": 2460.23381
+    },
+    {
+      "actual": 2158,
+      "persistence": 2162.0,
+      "seasonal": 2103.0,
+      "period": "2023-07",
+      "Ridge": 2399.15635,
+      "ExtraTrees": 2125.00875,
+      "MLP": 2415.53033
+    },
+    {
+      "actual": 2174,
+      "persistence": 2158.0,
+      "seasonal": 2125.0,
+      "period": "2023-08",
+      "Ridge": 2359.42593,
+      "ExtraTrees": 2109.53806,
+      "MLP": 2368.22813
+    },
+    {
+      "actual": 2191,
+      "persistence": 2174.0,
+      "seasonal": 2025.0,
+      "period": "2023-09",
+      "Ridge": 2271.92946,
+      "ExtraTrees": 2107.21167,
+      "MLP": 2096.45216
+    },
+    {
+      "actual": 2345,
+      "persistence": 2191.0,
+      "seasonal": 2131.0,
+      "period": "2023-10",
+      "Ridge": 2360.07986,
+      "ExtraTrees": 2137.04431,
+      "MLP": 2208.07451
+    },
+    {
+      "actual": 2267,
+      "persistence": 2345.0,
+      "seasonal": 2171.0,
+      "period": "2023-11",
+      "Ridge": 2412.15765,
+      "ExtraTrees": 2140.70194,
+      "MLP": 2289.6708
+    },
+    {
+      "actual": 2138,
+      "persistence": 2267.0,
+      "seasonal": 2195.0,
+      "period": "2023-12",
+      "Ridge": 2425.32148,
+      "ExtraTrees": 2137.56653,
+      "MLP": 2319.66797
+    },
+    {
+      "actual": 1362,
+      "persistence": 2138.0,
+      "seasonal": 2155.0,
+      "period": "2024-01",
+      "Ridge": 2260.33739,
+      "ExtraTrees": 2191.68648,
+      "MLP": 2390.035
+    },
+    {
+      "actual": 1120,
+      "persistence": 1362.0,
+      "seasonal": 1959.0,
+      "period": "2024-02",
+      "Ridge": 1695.27258,
+      "ExtraTrees": 1932.98917,
+      "MLP": 2304.61812
+    },
+    {
+      "actual": 1115,
+      "persistence": 1120.0,
+      "seasonal": 2191.0,
+      "period": "2024-03",
+      "Ridge": 1653.48908,
+      "ExtraTrees": 1761.43641,
+      "MLP": 2276.32171
+    },
+    {
+      "actual": 1124,
+      "persistence": 1115.0,
+      "seasonal": 2298.0,
+      "period": "2024-04",
+      "Ridge": 1520.95178,
+      "ExtraTrees": 1599.07563,
+      "MLP": 1787.86134
+    },
+    {
+      "actual": 1111,
+      "persistence": 1124.0,
+      "seasonal": 2396.0,
+      "period": "2024-05",
+      "Ridge": 1557.36013,
+      "ExtraTrees": 1606.19192,
+      "MLP": 1801.66389
+    },
+    {
+      "actual": 1043,
+      "persistence": 1111.0,
+      "seasonal": 2162.0,
+      "period": "2024-06",
+      "Ridge": 1428.7361,
+      "ExtraTrees": 1588.82643,
+      "MLP": 1655.50596
+    },
+    {
+      "actual": 1047,
+      "persistence": 1043.0,
+      "seasonal": 2158.0,
+      "period": "2024-07",
+      "Ridge": 1328.45416,
+      "ExtraTrees": 1525.3949,
+      "MLP": 1838.58508
+    },
+    {
+      "actual": 1107,
+      "persistence": 1047.0,
+      "seasonal": 2174.0,
+      "period": "2024-08",
+      "Ridge": 1286.44992,
+      "ExtraTrees": 1533.39393,
+      "MLP": 1864.3867
+    },
+    {
+      "actual": 1042,
+      "persistence": 1107.0,
+      "seasonal": 2191.0,
+      "period": "2024-09",
+      "Ridge": 1248.52456,
+      "ExtraTrees": 1516.9844,
+      "MLP": 1764.7575
+    },
+    {
+      "actual": 1136,
+      "persistence": 1042.0,
+      "seasonal": 2345.0,
+      "period": "2024-10",
+      "Ridge": 1302.77172,
+      "ExtraTrees": 1525.59073,
+      "MLP": 1824.48029
+    },
+    {
+      "actual": 1000,
+      "persistence": 1136.0,
+      "seasonal": 2267.0,
+      "period": "2024-11",
+      "Ridge": 1265.6395,
+      "ExtraTrees": 1510.65149,
+      "MLP": 1875.05823
+    },
+    {
+      "actual": 1006,
+      "persistence": 1000.0,
+      "seasonal": 2138.0,
+      "period": "2024-12",
+      "Ridge": 1218.00062,
+      "ExtraTrees": 1516.37143,
+      "MLP": 1851.53022
+    },
+    {
+      "actual": 1046,
+      "persistence": 1006.0,
+      "seasonal": 1362.0,
+      "period": "2025-01",
+      "Ridge": 870.05856,
+      "ExtraTrees": 1146.09917,
+      "MLP": 1219.60486
+    },
+    {
+      "actual": 864,
+      "persistence": 1046.0,
+      "seasonal": 1120.0,
+      "period": "2025-02",
+      "Ridge": 717.58074,
+      "ExtraTrees": 1118.70681,
+      "MLP": 1279.37054
+    },
+    {
+      "actual": 1071,
+      "persistence": 864.0,
+      "seasonal": 1115.0,
+      "period": "2025-03",
+      "Ridge": 761.08403,
+      "ExtraTrees": 1152.66236,
+      "MLP": 1249.45375
+    },
+    {
+      "actual": 1038,
+      "persistence": 1071.0,
+      "seasonal": 1124.0,
+      "period": "2025-04",
+      "Ridge": 873.87748,
+      "ExtraTrees": 1143.54591,
+      "MLP": 1276.0257
+    },
+    {
+      "actual": 1035,
+      "persistence": 1038.0,
+      "seasonal": 1111.0,
+      "period": "2025-05",
+      "Ridge": 910.29385,
+      "ExtraTrees": 1150.58833,
+      "MLP": 1287.57196
+    },
+    {
+      "actual": 1001,
+      "persistence": 1035.0,
+      "seasonal": 1043.0,
+      "period": "2025-06",
+      "Ridge": 858.97496,
+      "ExtraTrees": 1132.28647,
+      "MLP": 1291.1996
+    },
+    {
+      "actual": 1055,
+      "persistence": 1001.0,
+      "seasonal": 1047.0,
+      "period": "2025-07",
+      "Ridge": 877.83997,
+      "ExtraTrees": 1143.42375,
+      "MLP": 1303.62243
+    },
+    {
+      "actual": 1070,
+      "persistence": 1055.0,
+      "seasonal": 1107.0,
+      "period": "2025-08",
+      "Ridge": 938.55421,
+      "ExtraTrees": 1174.30458,
+      "MLP": 1312.33789
+    },
+    {
+      "actual": 1152,
+      "persistence": 1070.0,
+      "seasonal": 1042.0,
+      "period": "2025-09",
+      "Ridge": 883.53041,
+      "ExtraTrees": 1160.79077,
+      "MLP": 1273.70238
+    },
+    {
+      "actual": 1128,
+      "persistence": 1152.0,
+      "seasonal": 1136.0,
+      "period": "2025-10",
+      "Ridge": 990.79184,
+      "ExtraTrees": 1171.80486,
+      "MLP": 1417.57624
+    },
+    {
+      "actual": 1160,
+      "persistence": 1128.0,
+      "seasonal": 1000.0,
+      "period": "2025-11",
+      "Ridge": 901.2284,
+      "ExtraTrees": 1139.59875,
+      "MLP": 1399.87817
+    },
+    {
+      "actual": 1138,
+      "persistence": 1160.0,
+      "seasonal": 1006.0,
+      "period": "2025-12",
+      "Ridge": 973.28616,
+      "ExtraTrees": 1165.52347,
+      "MLP": 1371.36046
+    }
+  ]
+}
