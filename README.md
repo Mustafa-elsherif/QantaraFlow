@@ -1,5 +1,9 @@
 # قنطرة · QantaraFlow
 
+[افتح المنصة بالعربي](https://mustafa-elsherif.github.io/QantaraFlow/) · [English dashboard](https://mustafa-elsherif.github.io/QantaraFlow/?lang=en)
+
+المنصة بتفتح بالعربي. تقدر تغيّر اللغة من غير ما تفقد السيناريو أو ترتيب الجدول أو بحثك. ملف CSV بيتنزّل بلغة العرض.
+
 **[Inspect monthly ship traffic alongside capacity scenarios](https://mustafa-elsherif.github.io/QantaraFlow/)** · Change a scenario, inspect the paired values and export the matching records.
 
 Photo for context only · <a href="https://commons.wikimedia.org/wiki/File:Conti_Singa_(ship,_1996)_001.jpg">Vyacheslav Argenberg from Seattle, WA, USA</a> · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a> · اقتصاص للعرض. The figures below use the documented data and scenario assumptions.
