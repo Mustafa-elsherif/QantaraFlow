@@ -22,6 +22,12 @@ In 2025 the three-year flexible plan scored 12,222 loss points versus 13,042 for
 
 النقاط تعكس عجز السعة وفائضها وتغييرها. لا تمثل إيرادات أو تعليمات لتشغيل القناة. انخفاض التكلفة أفضل.
 
+## How it works
+
+![How it works. 144 months: Published transits, 2014 to 2025. Forecast tests: One step ahead over 48 months. Two contracts: Fixed for the year, or flexible by month. Chosen from the past: Only earlier years decide. Scored on the year: Shortage, surplus and change each cost points.](docs/diagrams/how-it-works.webp)
+
+![Loss in 2025. Points for shortage, surplus and change. Shorter is better.](docs/diagrams/results.webp)
+
 ## Explore the evidence
 
 - [Audit the source](notebooks/01-source.ipynb) and inspect [the data checks](results/audit.json).
